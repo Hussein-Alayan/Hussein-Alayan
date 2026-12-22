@@ -29,7 +29,7 @@ AI Product Engineer at Aspire Software. I build AI agents that talk to real cust
 ### 🧩 Client and side work
 
 - **Retail ERP and point of sale**: a multi-tenant system for a retail and distribution company, rebuilt from scratch to replace their legacy software. Private repo.
-- **[Pharmacy online store](https://pharma-ecommerce-seven.vercel.app/)**: a client's cosmetics and pharmacy shop with orders, loyalty points, promo codes, reviews and WhatsApp consults with the pharmacist (Laravel API, Next.js, PostgreSQL).
+- **[Pharmacy online store](https://www.aphraderme.com/)**: a client's cosmetics and pharmacy shop with orders, loyalty points, promo codes, reviews and WhatsApp consults with the pharmacist (Laravel API, Next.js, PostgreSQL).
 - **[dahabdaily](https://dahabdaily.com)**: a small one. Live gold and silver prices in Lebanon, in USD and LBP.
 
 ### ⚡ Stack
