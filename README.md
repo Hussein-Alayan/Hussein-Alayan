@@ -1,118 +1,50 @@
-<p align="center"> 
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTJnMXVmYWQ4cTdpa2J4cjhjZTQxemRuaW5ma21sMm1lOTEyNmYyOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FQyQEYd0KlYQ/giphy.gif" alt="Welcome GIF" />
-</p>
-
-<h1 align="center">Hi 👋, I'm Hussein</h1>
-<h3 align="center">A passionate Software Engineer from Lebanon</h3>
-
----
+<h2 align="center">Hey, I'm Hussein 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&speed=20&center=true&vCenter=true&width=1000&lines=Good%20software%20isn't%20written%2C%20it%20is%20engineered%20-%20Kent%20Beck" alt="Typing SVG Quote" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=700&lines=I+make+AI+pick+up+the+phone.;And+answer+WhatsApp.+And+Instagram.+And+your+website.;LLMs+are+fast+interns%2C+not+senior+engineers." alt="I make AI pick up the phone." />
 </p>
 
----
+AI Product Engineer at Aspire Software. I build AI agents that talk to real customers, on real calls, with real money on the line, from the API to the deploy.
 
-## 🔭 Current
-I graduated from **[SE FACTORY](https://www.sefactory.io/fse)** and I'm building full-stack products focused on automation and AI.
+### 🔭 What I'm on right now
 
----
+- **[RentWorks Plus](https://www.rentworksplus.com)**: rental management software for Bluebird Auto Rental Systems. Most of my week goes here.
+- **[HeyCarla](https://www.heycarla.ai)**: a voice AI that answers car-rental calls in under 2 seconds and books the reservation with no human on the line.
+- **On the side**: a multi-tenant AI agent platform. One AI employee per business, answering phone calls, WhatsApp, Messenger, Instagram and a website widget, then handing off to a human when it should. It's all private repos, which is why my contribution graph looks greyer than it really is.
 
-## 🤖 Most Recent Projects
+### 🧠 How I build
 
-### Slotify – B2B Appointment & Resource Management Platform
-I developed **Slotify**, a platform that automates bookings and client communication using AI.
+- If it only works in the demo, it doesn't work.
+- LLMs are fast interns, not senior engineers. Everything they write gets tests and a review.
+- I try every new model, tool and platform. I keep the ones that hold up in production. New isn't a reason to switch.
 
-**What I did:**  
-- Built a WhatsApp AI assistant (local LLM) to handle bookings, client inquiries, and scheduling conflicts.  
-- Implemented dynamic staff & resource assignment with smart cancellation handling.  
-- Developed an AI call assistant for bookings, Q&A, and instant support.  
-- Automated notifications and orchestrated workflows using n8n.  
-- Designed a multi-tenant architecture with centralized credentials for clients.  
+### 🛠️ Public work worth a look
 
-**Tech stack:** Next.js, TypeScript, Tailwind CSS, Laravel, FastAPI, PostgreSQL, Ollama (Mistral / LLaMA), Gemini streaming, n8n, Docker, WhatsApp Cloud API / Twilio, Vercel.
+| Project | What it is |
+|---|---|
+| [worldcup-rag](https://github.com/Hussein-Alayan/worldcup-rag) | RAG over the 2026 World Cup on Wikipedia. Hybrid search (dense + BM25, RRF, MMR), citations validated in code, and an evaluation harness for every retrieval choice. Styled like a print almanac, not a chat app. |
+| [aws-s3-cloud-storage](https://github.com/Hussein-Alayan/aws-s3-cloud-storage) | Go service for resumable multipart uploads to S3 with presigned URLs, per-tenant storage and upload state tracked in PostgreSQL. |
+| [Slotify](https://github.com/Hussein-Alayan/Slotify) | Booking automation SaaS with a WhatsApp AI assistant and a real-time AI call agent (Gemini streaming, FastAPI, Laravel, Next.js, n8n). |
 
-🔗 [View Repository](https://github.com/Hussein-Alayan/Slotify)
+### 🧩 Client and side work
 
----
+- **Retail ERP and point of sale**: a multi-tenant system for a retail and distribution company, rebuilt from scratch to replace their legacy software. Private repo.
+- **[Pharmacy online store](https://pharma-ecommerce-seven.vercel.app/)**: a client's cosmetics and pharmacy shop with orders, loyalty points, promo codes, reviews and WhatsApp consults with the pharmacist (Laravel API, Next.js, PostgreSQL).
+- **[dahabdaily](https://dahabdaily.com)**: a small one. Live gold and silver prices in Lebanon, in USD and LBP.
 
-### Novuim – Performance Optimizations & Improvements
-I optimized Novuim to improve dashboard and notification system performance.  
+### ⚡ Stack
 
-**What I did:**  
-- Implemented notification pagination with infinite scroll, reducing memory usage by ~95% for users with large notification backlogs.  
-- Optimized dashboard data loading with parallel queries (Promise.all), reducing load time by ~40%.  
-- Added intelligent query caching with TanStack Query, eliminating redundant API calls.  
-- Implemented query prefetching for smoother UX and faster initial render.  
-- Engineered exponential backoff with jitter for WebSocket reconnections to reduce server load.  
-- Optimized React rendering with useCallback to prevent unnecessary component re-renders.  
-- Added IntersectionObserver-based infinite scroll triggers to avoid layout thrashing.  
-- Implemented fire-and-forget background sync for notifications to keep UI responsive.  
-- Optimized database queries with server-side aggregations and batch processing for bulk operations.
+- **Languages:** Python, TypeScript, Go, PHP
+- **Backend:** NestJS, FastAPI, Laravel, PostgreSQL, event-driven services
+- **Frontend:** React, Next.js, Tailwind
+- **AI and voice:** OpenAI, Gemini, ElevenLabs, Twilio, LiveKit, RAG
+- **Messaging:** WhatsApp Cloud API, Messenger and Instagram (Meta Graph API)
+- **Infra:** Docker, Azure, AWS
 
----
+### 🐱 Fun fact
 
-## 📫 Reach Me
-✉️ alayen.hussein@gmail.com
+I absolutely adore cats.
 
----
+### 📫 Reach me
 
-## ⚡ Fun Fact
-I absolutely adore cats 🐱
-
----
-
-<h3 align="left">🔗 Connect with me</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/hussein-alayan-613072258" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/hussein_alayan" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-</p>
-
----
-
-### 🛠️ Languages & Tools
-
-#### 🎨 Frontend / Design
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" title="HTML5"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" title="CSS3"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" title="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" title="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" title="React"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" title="Next.js"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" title="Tailwind CSS"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" title="Figma"/>
-</p>
-
-#### 🧩 Backend
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" title="PHP"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" title="Laravel"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" title="Python"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" title="Java"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" title="C"/>
-</p>
-
-#### 🗃️ Databases
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" title="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" title="MySQL"/>
-</p>
-
-#### ☁️ DevOps & Tools
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" title="Docker"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" title="Git"/>
-</p>
-
----
-
-<h3 align="left">📊 GitHub Stats</h3>
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hussein-alayan&show_icons=true&locale=en&layout=compact&v=1" alt="Top Languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=hussein-alayan&show_icons=true&locale=en&v=1" alt="GitHub Stats" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/hussein-alayan-613072258) · alayen.hussein@gmail.com
